@@ -7,7 +7,9 @@ Form the initial partial user stories into a backlog of the product's requiremen
 
 --------------------------------------------------------------------
 
-### [2. User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T07/novelty/blob/main/novelty_storyboardp2.png)
+### 2. User Interface Mockups and Storyboard Sequences
+
+[Storyboard](https://github.com/CMPUT301F20T07/novelty/blob/main/novelty_storyboardp2.png)
 
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered.
 
