@@ -17,6 +17,6 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 --------------------------------------------------------------------
 
-### 3. Object-Oriented Analysis
+### [3. Object-Oriented Analysis](https://github.com/CMPUT301F20T07/novelty/blob/main/part2_UML.png)
 
 Document your initial object-oriented analysis using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Add notes if the purpose of a class, interface, or relationship is likely not clear to an outsider. The diagram(s) will likely evolve.
