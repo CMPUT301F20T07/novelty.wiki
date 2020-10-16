@@ -7,7 +7,7 @@ Form the initial partial user stories into a backlog of the product's requiremen
 
 --------------------------------------------------------------------
 
-### [2. User Interface Mockups and Storyboard Sequences]
+### 2. User Interface Mockups and Storyboard Sequences
 
 [Storyboard](https://github.com/CMPUT301F20T07/novelty/blob/main/novelty_storyboardp2.png)
 
