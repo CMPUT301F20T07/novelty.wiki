@@ -21,7 +21,7 @@
 * Week Oct. 26: 
 * Week Nov. 2:
 
-## Job Assign:
+## Job Assigned:
 
 ### Eleshba Fatima:
     User Profile
