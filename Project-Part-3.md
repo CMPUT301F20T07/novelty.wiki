@@ -11,6 +11,3 @@
 ***
 
 ### 4. Sprint Planning and Reviews
-Planning: 
-Actual progress:
-Job Assigned:
