@@ -12,3 +12,4 @@ It is a mobile application that allows owners to record the books they have and 
 
 [Project Part 2](https://github.com/CMPUT301F20T07/novelty/wiki/Project-Part-2)
 
+[Project Part 3](https://github.com/CMPUT301F20T07/novelty/wiki/Project-Part-3)
