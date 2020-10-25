@@ -10,4 +10,5 @@
 
 ***
 
-### 4. Sprint Planning and Reviews
+### 4. [Sprint Planning and Reviews] ([https://github.com/CMPUT301F20T07/novelty/wiki/Sprint-Planning-and-Reviews)
+
