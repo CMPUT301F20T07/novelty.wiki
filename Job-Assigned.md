@@ -1,0 +1,23 @@
+Job Assigned:
+Eleshba Fatima:
+User Profile
+US 02.01.01 User Profile & sign in
+US 02.02.01 Edit contact information
+US 02.03.01 Show user's profile
+Zoey Pu:
+Books
+US 01.01.01 Add a book denoted with description
+US 01.02.01 Get book description by scanning
+US 01.03.01 Current status of a book
+US 01.04.01 View a list of my books with details
+US 01.05.01 View books filtered by status
+US 01.06.01 View and Edit descriptions of my own books
+US 01.07.01 Delete my own book
+Xingjie He:
+Searching
+US 03.01.01 Search available books by keyword
+US 03.02.01 Search Results
+US 04.01.01 Request book
+Hao Gu:
+Yifan Wu:
+Batu:
