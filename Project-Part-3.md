@@ -21,7 +21,7 @@
 * Week Oct. 26: 
 * Week Nov. 2:
 
-## Job Assigned:
+[Job Assigned](https://github.com/CMPUT301F20T07/novelty/wiki/Job-Assigned)
 
 ### Eleshba Fatima:
     User Profile
