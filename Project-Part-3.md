@@ -10,16 +10,4 @@
 
 ***
 
-### 4. [Sprint Planning and Reviews](https://github.com/CMPUT301F20T07/novelty/wiki/Project-Part-3/Sprint-Planning-and-Reviews-Part-3)
-## Planning:
-* Week Oct. 19: Start coding
-* Week Oct. 26: Finish User Story 01, 02 and 03
-* Week Nov. 2: Finish User Story 04 and 05 and review code
-
-## Actual Progress:
-* Week Oct. 19:
-* Week Oct. 26: 
-* Week Nov. 2:
-
-[Job Assigned](https://github.com/CMPUT301F20T07/novelty/wiki/Job-Assigned)
-
+[4. Sprint Planning and Reviews](https://github.com/CMPUT301F20T07/novelty/wiki/Sprint)
