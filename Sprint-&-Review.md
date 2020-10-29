@@ -38,12 +38,19 @@
     US 08.01.01 Attach a photograph to my book
     US 08.02.01 Delete any attached photograph
     US 08.03.01 View attached photograph for a book
+    US 07.01.01 Hand over a borrowed book (with Batu)
+    US 07.02.01 Receive a returned book (with Batu)
 
 
 ### Yifan Wu:
 
 
 ### Batu:
+    US 06.01.01 Hand over a book
+    US 06.02.01 Receive an accepted book
+    US 06.03.01 View a list of borrowing books
+    US 07.01.01 Hand over a borrowed book (with Hao)
+    US 07.02.01 Receive a returned book (with Hao)
 
 
 
