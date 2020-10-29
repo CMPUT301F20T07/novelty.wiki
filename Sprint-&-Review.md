@@ -35,7 +35,9 @@
     US 04.01.01 Request book
 
 ### Hao Gu:
-
+    US 08.01.01 Attach a photograph to my book
+    US 08.02.01 Delete any attached photograph
+    US 08.03.01 View attached photograph for a book
 
 
 ### Yifan Wu:
