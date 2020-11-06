@@ -4,7 +4,7 @@
 * Week Nov. 2: Finish User Story 04 and 05 and review code
 
 ## Actual Progress:
-* Week Oct. 19:
+* Week Oct. 19: Start coding
 * Week Oct. 26: 
 * Week Nov. 2:
 
