@@ -6,7 +6,7 @@
 ## Actual Progress:
 * Week Oct. 19: Start coding
 * Week Oct. 26: Finish US 02.01.01 and US 03
-* Week Nov. 2: Finish some functionality of US 01, finish US 04, 05, 06, 07 and 08
+* Week Nov. 2: Finish some functionality of US 01,  06, finish US 04, 05, 07 and 08
 
 ## Job Assigned:
 
