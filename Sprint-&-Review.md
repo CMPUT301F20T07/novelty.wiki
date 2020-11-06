@@ -6,7 +6,7 @@
 ## Actual Progress:
 * Week Oct. 19: Start coding
 * Week Oct. 26: 
-* Week Nov. 2:
+* Week Nov. 2: Finish
 
 ## Job Assigned:
 
