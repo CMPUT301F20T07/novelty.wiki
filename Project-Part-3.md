@@ -2,7 +2,7 @@
 
 ***
 
-### 2. Product Backlog(https://trello.com/b/ggPvCvAz/project-backlog)
+### [2. Product Backlog](https://trello.com/b/ggPvCvAz/project-backlog)
 
 ***
 
