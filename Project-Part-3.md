@@ -15,4 +15,6 @@
 
 ### [4. Sprint Planning and Review](https://github.com/CMPUT301F20T07/novelty/wiki/Sprint-&-Review)
 
+----------------------------------------
+
 ### 5. Code Documentation
