@@ -9,7 +9,7 @@
 ### 3. User Interface Mockups and Storyboard Sequences
 [UI Mockups](https://github.com/CMPUT301F20T07/novelty/blob/main/doc/MockP3.jpg)
 
-[Storyboard]
+[Storyboard](https://github.com/CMPUT301F20T07/novelty/blob/main/doc/StoryboardP3.png)
 
 ***
 
