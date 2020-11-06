@@ -18,3 +18,5 @@
 ----------------------------------------
 
 ### 5. Code Documentation
+[Javadoc](https://github.com/CMPUT301F20T07/novelty/blob/main/Javadoc_part3.zip)
+
