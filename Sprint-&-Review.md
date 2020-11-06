@@ -5,8 +5,8 @@
 
 ## Actual Progress:
 * Week Oct. 19: Start coding
-* Week Oct. 26: 
-* Week Nov. 2: Finish
+* Week Oct. 26: Finish US 02.01.01 and US 03
+* Week Nov. 2: Finish some functionality of US 01, finish US 04, 05, 06, 07 and 08
 
 ## Job Assigned:
 
@@ -61,7 +61,4 @@
     US 06.03.01 View a list of borrowing books
     US 07.01.01 Hand over a borrowed book (with Hao)
     US 07.02.01 Receive a returned book (with Hao)
-
-
-
 
