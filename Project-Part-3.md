@@ -1,5 +1,5 @@
 ### 1. Object-Oriented Design
-### UML diagram
+[UML diagram](https://github.com/CMPUT301F20T07/novelty/blob/main/UML_part3.png)
 
 ***
 
