@@ -1,16 +1,17 @@
 ## Planning:
-* Week Nov. 9: Start coding
-* Week Nov. 16: Finish User Story 01, 02 and 03
-* Week Nov. 23: Finish User Story 04 and 05 and review code
+* Week Nov. 9: Continue working on the project left from part 3 
+* Week Nov. 16: Debug and finish location
+* Week Nov. 23:  Review and finish all
 
 ## Actual Progress:
-* Week Oct. 19: Start coding
-* Week Oct. 26: Finish US 02.01.01 and US 03
-* Week Nov. 2: Finish some functionality of US 01,  06, finish US 04, 05, 07 and 08
+* Week Nov. 9: had meeting and Assigned job
+* Week Nov. 16: Debug and finish location
+* Week Nov. 23: Connect database with the app and finish all functionality
 
 ## Job Assigned:
 
 ### Eleshba Fatima:
+    debugging the register activity,
     US 02.02.01 Edit contact information
     US 02.03.01 Show user's profile
 
@@ -22,37 +23,32 @@
    
 
 ### Xingjie He:
-    Searching & Accepting
-    US 03.01.01 Search available books by keyword
-    US 03.02.01 Search Results
-    US 05.01.01 Accept a request of my book (with Yifan)
-    US 05.02.01 Decline a request on my books (with Yifan)
+    finish Searching & Accepting
+    US 04.03.01 Notification of request
     US 05.03.01 Get notification of an accepted request (with Yifan)
-    US 05.04.01 View all accepted request with details (with Yifan)
-    US 09.01.01
+    US 09.01.01 Specify location of a book when accepting a request (with Yifan)
+    US 09.02.01 Get the location of a book when it will be borrowing (with Yifan)
 
 ### Yifan Wu:
-    Requesting & Accepting
-    US 04.01.01 Request book
-    US 04.02.01 View a list of requested books
+    finish Requesting & Accepting
     US 04.03.01 Notification of request
-    US 04.04.01 View all the requests of a book
-    US 05.01.01 Accept a request of my book (with Xingjie)
-    US 05.02.01 Decline a request on my books (with Xingjie)
     US 05.03.01 Get notification of an accepted request (with Xingjie)
-    US 05.04.01 View all accepted request with details (with Xingjie)
+    US 09.01.01 Specify location of a book when accepting a request (with Xingjie)
+    US 09.02.01 Get the location of a book when it will be borrowing (with Xingjie)
 
 ### Hao Gu:
     US 01.01.01 Add a book denoted with description
     US 01.04.01 View a list of my books with details
     US 01.06.01 View and Edit descriptions of my own books
     US 01.07.01 Delete my own book
+    add book database
 
 ### Batu:
     Borrowing & Returning
     US 06.01.01 Hand over a book
     US 06.02.01 Receive an accepted book
     US 06.03.01 View a list of borrowing books
-    US 07.01.01 Hand over a borrowed book (with Hao)
-    US 07.02.01 Receive a returned book (with Hao)
+    US 07.01.01 Hand over a borrowed book 
+    US 07.02.01 Receive a returned book
+    add book database
 
