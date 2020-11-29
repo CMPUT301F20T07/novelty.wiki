@@ -1,11 +1,11 @@
 ## Planning:
 * Week Nov. 9: Continue working on the project left from part 3 
-* Week Nov. 16: Debug and finish location
+* Week Nov. 16: Debug and start coding for location
 * Week Nov. 23:  Review and finish all
 
 ## Actual Progress:
 * Week Nov. 9: had meeting and Assigned job
-* Week Nov. 16: Debug and finish location
+* Week Nov. 16: Debug and start coding for location
 * Week Nov. 23: Connect database with the app and finish all functionality
 
 ## Job Assigned:
