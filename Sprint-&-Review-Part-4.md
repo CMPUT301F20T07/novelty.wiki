@@ -11,7 +11,7 @@
 ## Job Assigned:
 
 ### Eleshba Fatima:
-    debugging the register activity,
+    debugging the register activity
     US 02.02.01 Edit contact information
     US 02.03.01 Show user's profile
 
@@ -20,8 +20,8 @@
     US 01.03.01 Current status of a book
     US 01.04.01 View a list of my books with details
     US 01.05.01 View books filtered by status
+    extra feature: app icon
    
-
 ### Xingjie He:
     finish Searching & Accepting
     US 04.03.01 Notification of request
@@ -41,7 +41,8 @@
     US 01.04.01 View a list of my books with details
     US 01.06.01 View and Edit descriptions of my own books
     US 01.07.01 Delete my own book
-    add book database
+    add book database and connect all data
+    fix uploading images
 
 ### Batu:
     Borrowing & Returning
