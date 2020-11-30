@@ -25,4 +25,4 @@
 
 
 ### 6. Video Link
-https://drive.google.com/file/d/1K20ed6y183GhHoceZjub8UjTWIJr0vf8/view
+https://drive.google.com/file/d/1K20ed6y183GhHoceZjub8UjTWIJr0vf8/view?usp=sharing
