@@ -14,6 +14,7 @@
     debugging the register activity
     US 02.02.01 Edit contact information
     US 02.03.01 Show user's profile
+    Debug the database, register
 
 ### Zoey Pu:
     US 01.02.01 Get book description by scanning
